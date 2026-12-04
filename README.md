@@ -1,4 +1,4 @@
-# TWU skeleton
+# twu-public
 
 A production-grade **skeleton** of a local-first, multi-agent working system.
 
@@ -17,8 +17,8 @@ Anything not in this repository is not part of the skeleton. If a feature is not
 ## Quick start
 
 ```sh
-git clone https://github.com/Ethan-da-Tech-Wizard/twu-skeleton.git
-cd twu-skeleton
+git clone https://github.com/Ethan-da-Tech-Wizard/twu-public.git
+cd twu-public
 python3 --version        # 3.10 or newer
 python3 -B -m unittest discover -s tests -q
 ```

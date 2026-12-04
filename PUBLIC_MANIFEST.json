@@ -56,7 +56,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "0695b12f423befa670a11758588b85a294e85b95def1bc23ef5a0ff26c13ab7b",
+      "sha256": "3f59cbdb0be6debee8b6bde6fad65588f1eaf24ca4590864d0773610168712bc",
       "mode": "template",
       "reason": "public repo template"
     },
